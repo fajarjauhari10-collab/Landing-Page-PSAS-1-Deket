@@ -18,7 +18,7 @@ const APP_CONFIG = {
 
   schools: [
     { id: "sdn-sidorejo", name: "SDN SIDOREJO", subjects: [
-      { id: "agama", name: "Pendidikan Agama", url: "", enabled: true },
+      { id: "agama", name: "Pendidikan Agama", url: "https://script.google.com/macros/s/AKfycbz75ILVYbU75GUKs_s32pcWsZQyNWZ7vRDjU8Y8T9_K1lHidwtu_QfZt0rcoyRLL2bo/exec", enabled: true },
       { id: "pancasila", name: "Pendidikan Pancasila", url: "", enabled: true } ] },
     { id: "sdn-deketkulon", name: "SDN DEKETKULON", subjects: [
       { id: "agama", name: "Pendidikan Agama", url: "", enabled: true },
